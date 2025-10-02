@@ -1,16 +1,33 @@
-# React + Vite
+# 💰 Expense Splitter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and intuitive **Expense Splitter** app built with **React.js** and **Tailwind CSS**. Track shared expenses, add friends, and see your balances at a glance. Integrated **React Toastify** for smooth notifications.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# 🌐 Live Demo
 
-## React Compiler
+Check out the app live on Netlify: [Link Text](https://expence-splitter.netlify.app)
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- Add friends and manage your group.
+- Add expenses with title, amount, and payee.
+- Automatic balance calculation:
+  - How much **you should get**
+  - How much **you owe**
+- Delete expenses or friends easily.
+- Notifications for actions using **React Toastify**.
+- Clean, responsive UI built with **Tailwind CSS**.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- **React.js** (Functional Components + Hooks)  
+- **Tailwind CSS** for styling  
+- **React Toastify** for notifications  
+- **JavaScript** (ES6+)  
+
+---
+
+
